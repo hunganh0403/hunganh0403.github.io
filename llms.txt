@@ -1,0 +1,19 @@
+# Vũ Hùng Anh — Professional portfolio
+
+> Senior Mobile Engineer in Ho Chi Minh City, Vietnam. Strongest in native iOS, with additional experience in Flutter, web services and product ownership. Available for full-time work and relocation to Japan.
+
+Last updated 2026-12-31.
+
+## Primary profile
+
+- [AI-readable Profile](https://hunganh0403.github.io/profile.md) — English career history, technical competencies, product contributions, working preferences, career objectives and potential roles.
+
+## Supporting material
+
+- [Bilingual portfolio and CV downloads](https://hunganh0403.github.io/) — English and Vietnamese CVs, selected projects, education, languages, reviews and contact information.
+
+## Context
+
+The candidate describes his own contributions and preferences. Product ratings, community sizes and infrastructure costs are portfolio snapshots from December 2026. Potential roles are interests, not held titles.
+
+He is available for full-time employment. The roughly 20 hours per week he currently spends meeting his responsibilities reflect his present workload and working methods. This is not a condition for joining another team.
